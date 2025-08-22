@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo Mobile App</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- DaisyUI CDN link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <!-- Tailwind CSS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+</head>
+
+<body class="bg-[#F4F5F7] h-[100vh] flex flex-col justify-center items-center font-[Outfit]">
+    <div class="h-[130px] w-[300px] bg-[url('./assets/bg.png')] bg-cover flex justify-center items-center">
+        <img src="./assets/Group.png" alt="">
+    </div>
+    <form class="w-[402px] bg-white p-8 rounded-3xl">
+        <div class="pb-4">
+            <label class="font-medium" for="mobile">Mobile Number</label>
+            <br>
+            <input class="py-4 px-5 rounded-[32px] border-none bg-[#F4F5F7] text-[#080808] outline-none mt-3 w-full" type="text" placeholder="Enter your name">
+        </div>
+        <div class="pb-4">
+            <label class="font-medium" for="mobile">4 Digit Pin</label>
+            <br>
+            <input class="py-4 px-5 rounded-[32px] border-none bg-[#F4F5F7] text-[#080808] outline-none mt-3 w-full" type="text" placeholder="Enter 4 Digit Pin">
+        </div>
+
+        <button id="login-btn" onclick=" " class="w-full bg-[#0874F2] font-semibold text-xl text-white py-[14px] px-[20px] rounded-[32px]">Login</button>
+
+
+
+    </form>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
