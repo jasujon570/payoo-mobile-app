@@ -1,11 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- font awesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- DaisyUI CDN link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <!-- Tailwind CSS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <h1>I am home page</h1>
+
+<body class="bg-[#F4F5F7] h-[100vh] p-6">
+    <nav class="min-h-[84px] flex items-center justify-between max-w-lg mx-auto border-b border-[rgba(8,8,8,0.1)]">
+        <div class="flex justify-center items-cente gap-2">
+            <img src="./assets/Group.png" class="w-[50px]">
+            <div>
+                <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)]">$45000</h2>
+                <p class="text-[14px] text-[rgba(8,8,8,0.5)]">Available Balance</p>
+            </div>
+        </div>
+        <div>
+            <button class="btn rounded-lg py-[9px] px-3 text-[rgba(8,8,8,0.5)] text-[14px]"><img src="./assets/logout.png" alt="">Log Out</button>
+        </div>
+    </nav>
+    
 </body>
+
 </html>
