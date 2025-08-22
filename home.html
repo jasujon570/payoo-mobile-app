@@ -23,20 +23,99 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="bg-[#F4F5F7] h-[100vh] p-6">
-    <nav class="min-h-[84px] flex items-center justify-between max-w-lg mx-auto border-b border-[rgba(8,8,8,0.1)]">
-        <div class="flex justify-center items-cente gap-2">
-            <img src="./assets/Group.png" class="w-[50px]">
-            <div>
-                <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)]">$45000</h2>
-                <p class="text-[14px] text-[rgba(8,8,8,0.5)]">Available Balance</p>
+<body class="bg-[#F4F5F7] min-h-[100vh] border border-red-600 max-w-lg mx-auto font-[Outfit]">
+
+    <div class="bg-white rounded-b-3xl">
+        <nav class="min-h-[84px] flex items-center justify-between border-b border-[rgba(8,8,8,0.1)] p-6">
+            <div class="flex justify-center items-cente gap-2">
+                <img src="./assets/Group.png" class="w-[50px]">
+                <div>
+                    <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)]">$45000</h2>
+                    <p class="text-[14px] text-[rgba(8,8,8,0.5)]">Available Balance</p>
+                </div>
             </div>
-        </div>
-        <div>
-            <button class="btn rounded-lg py-[9px] px-3 text-[rgba(8,8,8,0.5)] text-[14px]"><img src="./assets/logout.png" alt="">Log Out</button>
-        </div>
-    </nav>
-    
+            <div>
+                <button class="btn rounded-lg py-[9px] px-3 text-[rgba(8,8,8,0.5)] text-[14px]"><img
+                        src="./assets/logout.png" alt="">Log Out</button>
+            </div>
+        </nav>
+
+        <section class="pt-8 pb-6 px-6">
+            <h2 class="font-bold text-2xl leading-[30px] text-[#080808] pb-3">🔥 Welcome to Payooo!</h2>
+            <p class="text-[rgba(8,8,8,0.5)] leading-[26px]">Enjoy easy and convenient financial services with us.
+                Cashout charge is low and </p>
+        </section>
+
+        <section class="grid grid-cols-3 gap-4 p-6">
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/wallet1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Add Money</p>
+            </div>
+
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/send1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Cashout</p>
+            </div>
+
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/money1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Transfer Money</p>
+            </div>
+
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/bonus1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Get Bonus</p>
+            </div>
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/purse1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Pay Bill</p>
+            </div>
+            <div
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                <img src="./assets/transaction1.png" alt="">
+                <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Transactions</p>
+            </div>
+
+        </section>
+    </div>
+
+    <div class="all-form-section p-4">
+        <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Add Money</h2>
+        <form class="bg-white p-4 rounded-3xl">
+            <div>
+                <label class="font-medium text-[rgba(8,8,8,0.7)]" for="">Select A Bank</label>
+                <br>
+                <select class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none">
+                    <option>Select a Bank</option>
+                    <option>AB Bank</option>
+                    <option>City Bank</option>
+                    <option>Bank Asia</option>
+                </select>
+            </div>
+            <div class="pt-4">
+                <label class="font-medium text-[rgba(8,8,8,0.7)]" for="">Bank Account Number</label>
+                <br>
+                <input class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light" type="text" placeholder="Enter 11 digit account number">
+            </div>
+            <div class="py-4">
+                <label class="font-medium text-[rgba(8,8,8,0.7)]" for="" >Amount to Add</label>
+                <br>
+                <input class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light" type="text" placeholder="Enter 11 digit account number" type="text" placeholder="Add Amount to withdraw">
+            </div>
+            <div>
+                <label class="font-medium text-[rgba(8,8,8,0.7)]" for="">Pin Number</label>
+                <br>
+                <input class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light" type="text" placeholder="Enter 11 digit account number" type="text" placeholder="Enter 4 digit pin number">
+            </div>
+            <button class="w-full py-[14px] bg-[#0874F2] rounded-[32px] font-semibold text-[20px] text-white mt-[30px]">Add Money</button>
+        </form>
+    </div>
+
 </body>
 
 </html>
