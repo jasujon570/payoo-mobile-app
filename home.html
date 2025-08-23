@@ -23,7 +23,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="bg-[#F4F5F7] min-h-[100vh] border border-red-600 max-w-lg mx-auto font-[Outfit]">
+<body class="bg-[#F4F5F7] min-h-[100vh] max-w-lg mx-auto font-[Outfit]">
 
     <div class="bg-white rounded-b-3xl">
         <nav class="min-h-[84px] flex items-center justify-between border-b border-[rgba(8,8,8,0.1)] p-6">
@@ -49,35 +49,35 @@
 
         <section class="grid grid-cols-3 gap-4 p-6">
             <div id="add-money-button"
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/wallet1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Add Money</p>
             </div>
 
             <div id="cashout-button"
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/send1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Cashout</p>
             </div>
 
-            <div
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+            <div id="transfer-money-button"
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/money1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Transfer Money</p>
             </div>
 
-            <div
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+            <div id="get-bonus-button"
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/bonus1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Get Bonus</p>
             </div>
-            <div
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+            <div id="pay-bill-button"
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/purse1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Pay Bill</p>
             </div>
-            <div
-                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center">
+            <div id="transaction-button"
+                class="w-[123px] h-[90px] border border-[rgba(8,8,8,0.1)] rounded-xl flex flex-col justify-center items-center forms-btn">
                 <img src="./assets/transaction1.png" alt="">
                 <p class="pt-2 text-[14px] text-[rgba(8,8,8,0.7)]">Transactions</p>
             </div>
@@ -87,7 +87,7 @@
 
     <!-- Add Money Section Start -->
     <div class="all-form-section p-4">
-        <div id="add-money-parent">
+        <div id="add-money-parent" class="forms hidden">
             <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Add Money</h2>
             <form class="bg-white p-4 rounded-3xl">
                 <div>
@@ -129,8 +129,8 @@
                     Money</button>
             </form>
         </div>
-
-        <div id="cashout-parent" class="hidden">
+        <!-- cashout form -->
+        <div id="cashout-parent" class="forms hidden">
             <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Cash Out</h2>
             <form class="bg-white p-4 rounded-3xl">
                 <div class="pt-4">
@@ -160,6 +160,114 @@
                     class="w-full py-[14px] bg-[#0874F2] rounded-[32px] font-semibold text-[20px] text-white mt-[30px]">Withdraw
                     Money</button>
             </form>
+        </div>
+        <!-- transfer money form -->
+        <div id="transfer-money-parent" class="forms hidden">
+            <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Transfer Money</h2>
+            <form class="bg-white p-4 rounded-3xl">
+                <div class="pt-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Agent Number</label>
+                    <br>
+                    <input id="agent-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 11 digit account number">
+                </div>
+                <div class="py-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Amount</label>
+                    <br>
+                    <input id="withdraw-amount"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Add Amount to withdraw" type="text"
+                        placeholder="Add Amount to withdraw">
+                </div>
+                <div>
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Pin Number</label>
+                    <br>
+                    <input id="pin-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 4 digit pin number" type="text"
+                        placeholder="Enter 4 digit pin number">
+                </div>
+                <button id="withdraw-money-btn"
+                    class="w-full py-[14px] bg-[#0874F2] rounded-[32px] font-semibold text-[20px] text-white mt-[30px]">Transfer
+                    Money</button>
+            </form>
+        </div>
+        <!-- get bouns form -->
+        <div id="get-bonus-parent" class="forms hidden">
+            <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Get Bonus</h2>
+            <form class="bg-white p-4 rounded-3xl">
+                <div class="pt-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Agent Number</label>
+                    <br>
+                    <input id="agent-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 11 digit account number">
+                </div>
+                <div class="py-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Amount</label>
+                    <br>
+                    <input id="withdraw-amount"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Add Amount to withdraw" type="text"
+                        placeholder="Add Amount to withdraw">
+                </div>
+                <div>
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Pin Number</label>
+                    <br>
+                    <input id="pin-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 4 digit pin number" type="text"
+                        placeholder="Enter 4 digit pin number">
+                </div>
+                <button id="withdraw-money-btn"
+                    class="w-full py-[14px] bg-[#0874F2] rounded-[32px] font-semibold text-[20px] text-white mt-[30px]">Get
+                    Bonus
+                </button>
+            </form>
+        </div>
+        <!-- pay bill form -->
+        <div id="pay-bill-parent" class="forms hidden">
+            <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] mb-4">Pay Bill</h2>
+            <form class="bg-white p-4 rounded-3xl">
+                <div class="pt-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Agent Number</label>
+                    <br>
+                    <input id="agent-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 11 digit account number">
+                </div>
+                <div class="py-4">
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Amount</label>
+                    <br>
+                    <input id="withdraw-amount"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Add Amount to withdraw" type="text"
+                        placeholder="Add Amount to withdraw">
+                </div>
+                <div>
+                    <label class="font-medium text-[rgba(8,8,8,0.7)]">Pin Number</label>
+                    <br>
+                    <input id="pin-number"
+                        class="mt-3 w-full py-4 px-5 rounded-[32px] bg-[#F4F5F7] outline-none border-none text-[#080808] font-light"
+                        type="text" placeholder="Enter 4 digit pin number" type="text"
+                        placeholder="Enter 4 digit pin number">
+                </div>
+                <button id="withdraw-money-btn"
+                    class="w-full py-[14px] bg-[#0874F2] rounded-[32px] font-semibold text-[20px] text-white mt-[30px]">Pay
+                    Bill</button>
+            </form>
+        </div>
+        <!-- Transactions form -->
+        <div id="transactions-parent" class="forms hidden">
+            <div class="flex justify-between items-center border border-red-400 mb-4 ">
+                <h2 class="font-extrabold text-[18px] text-[rgba(8,8,8,0.9)] ">Transactions History</h2>
+                <p class="text-[rgba(8,8,8,0.5) text-[14px]">View All</p>
+            </div>
+            <div id="transaction-container">
+                
+            </div>
+
         </div>
     </div>
 
